@@ -26,7 +26,7 @@
             background-color: #0b0214;
         }
 
-        /* Fondo DJFOTO con Blur Suave para que sea Distinguible */
+        /* Fondo DJFOTO con Blur Ultra Leve para Máxima Visibilidad */
         .bg-image {
             position: fixed;
             top: -10px;
@@ -35,18 +35,18 @@
             bottom: -10px;
             background: url('DJFOTO.png') no-repeat center center fixed;
             background-size: cover;
-            filter: blur(4px) brightness(0.50) contrast(1.1);
-            -webkit-filter: blur(4px) brightness(0.50) contrast(1.1);
-            transform: scale(1.03);
+            filter: blur(1px) brightness(0.65) contrast(1.05);
+            -webkit-filter: blur(1px) brightness(0.65) contrast(1.05);
+            transform: scale(1.02);
             z-index: -2;
         }
 
         /* Capa de destello ambiental neón detrás del cristal */
         .ambient-light {
             position: fixed;
-            width: 300px;
-            height: 300px;
-            background: radial-gradient(circle, rgba(255, 0, 127, 0.35) 0%, rgba(0, 240, 255, 0.25) 50%, rgba(0,0,0,0) 70%);
+            width: 320px;
+            height: 320px;
+            background: radial-gradient(circle, rgba(255, 0, 127, 0.25) 0%, rgba(0, 240, 255, 0.2) 50%, rgba(0,0,0,0) 70%);
             border-radius: 50%;
             top: 50%;
             left: 50%;
@@ -57,26 +57,26 @@
         }
 
         @keyframes pulse-light {
-            0% { transform: translate(-50%, -50%) scale(0.9); opacity: 0.5; }
-            100% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.8; }
+            0% { transform: translate(-50%, -50%) scale(0.9); opacity: 0.4; }
+            100% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.7; }
         }
 
-        /* Tarjeta Principal Estilo Apple Liquid Glass (Glassmorphism) */
+        /* Tarjeta Principal Estilo Liquid Glass Transparente */
         .glass-card {
             width: 100%;
             max-width: 480px;
-            background: rgba(18, 9, 28, 0.70);
-            backdrop-filter: blur(25px) saturate(190%);
-            -webkit-backdrop-filter: blur(25px) saturate(190%);
-            border: 1px solid rgba(255, 255, 255, 0.20);
-            border-top: 1px solid rgba(255, 255, 255, 0.40);
-            border-left: 1px solid rgba(255, 255, 255, 0.28);
+            background: rgba(12, 6, 20, 0.42);
+            backdrop-filter: blur(5px) saturate(140%);
+            -webkit-backdrop-filter: blur(5px) saturate(140%);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-top: 1px solid rgba(255, 255, 255, 0.45);
+            border-left: 1px solid rgba(255, 255, 255, 0.30);
             border-radius: 28px;
             padding: 30px 22px;
             box-shadow: 
-                0 30px 60px rgba(0, 0, 0, 0.7),
-                inset 0 1px 0 rgba(255, 255, 255, 0.30),
-                0 0 25px rgba(0, 240, 255, 0.18);
+                0 30px 60px rgba(0, 0, 0, 0.6),
+                inset 0 1px 0 rgba(255, 255, 255, 0.35),
+                0 0 25px rgba(0, 240, 255, 0.2);
             text-align: center;
             position: relative;
             z-index: 1;
@@ -90,7 +90,7 @@
             background: linear-gradient(135deg, #ffffff 0%, #ff77bc 50%, #00f0ff 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            text-shadow: 0 0 25px rgba(255, 0, 127, 0.5);
+            text-shadow: 0 0 20px rgba(255, 0, 127, 0.6);
             margin-bottom: 4px;
         }
 
@@ -100,21 +100,20 @@
             font-weight: 600;
             letter-spacing: 1px;
             margin-bottom: 22px;
-            text-shadow: 0 0 10px rgba(0, 240, 255, 0.6);
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.8);
         }
 
-        /* Casete Retro con Vidrio Esmerilado */
+        /* Casete Retro Transparente */
         .cassette-box {
             margin: 20px auto;
             width: 290px;
             height: 185px;
-            background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(10px);
-            border: 2px solid rgba(255, 0, 127, 0.7);
+            background: rgba(0, 0, 0, 0.35);
+            border: 2px solid rgba(255, 0, 127, 0.8);
             border-radius: 16px;
             padding: 14px;
             position: relative;
-            box-shadow: 0 8px 32px rgba(255, 0, 127, 0.25), inset 0 0 15px rgba(255, 0, 127, 0.15);
+            box-shadow: 0 8px 32px rgba(255, 0, 127, 0.3), inset 0 0 15px rgba(255, 0, 127, 0.2);
         }
 
         .cassette-label {
@@ -127,7 +126,7 @@
             text-transform: uppercase;
             letter-spacing: 1.2px;
             border: 1.5px solid #ffff00;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
         }
 
         .cassette-wheels {
@@ -140,7 +139,7 @@
         .wheel {
             width: 44px;
             height: 44px;
-            background: rgba(15, 10, 25, 0.8);
+            background: rgba(10, 5, 18, 0.85);
             border-radius: 50%;
             border: 4px dashed #00f0ff;
             box-shadow: 0 0 12px #00f0ff;
@@ -161,17 +160,16 @@
             transform: translateX(-50%);
             width: 150px;
             height: 22px;
-            background: rgba(20, 10, 30, 0.9);
-            border-top: 2px solid rgba(255, 0, 127, 0.7);
-            border-left: 2px solid rgba(255, 0, 127, 0.7);
-            border-right: 2px solid rgba(255, 0, 127, 0.7);
+            background: rgba(15, 8, 22, 0.9);
+            border-top: 2px solid rgba(255, 0, 127, 0.8);
+            border-left: 2px solid rgba(255, 0, 127, 0.8);
+            border-right: 2px solid rgba(255, 0, 127, 0.8);
             border-radius: 6px 6px 0 0;
         }
 
-        /* Cita de Frase */
+        /* Cita de Frase Transparente */
         .quote-card {
-            background: rgba(255, 255, 255, 0.06);
-            backdrop-filter: blur(12px);
+            background: rgba(0, 0, 0, 0.45);
             border-left: 4px solid #ffff00;
             border-radius: 0 14px 14px 0;
             padding: 14px 16px;
@@ -180,19 +178,21 @@
             text-align: left;
             font-size: 0.92em;
             line-height: 1.5;
-            color: #f0f0f0;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            color: #ffffff;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
         }
 
-        /* Tabla de Detalles con Estilo Liquid */
+        /* Tabla de Detalles */
         .details-table {
             width: 100%;
             margin: 22px 0;
             border-collapse: collapse;
+            background: rgba(0, 0, 0, 0.25);
+            border-radius: 12px;
         }
 
         .details-table td {
-            padding: 12px 6px;
+            padding: 12px 8px;
             vertical-align: top;
             font-size: 0.92em;
         }
@@ -215,15 +215,15 @@
             text-align: left;
             color: #ffffff;
             line-height: 1.45;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.8);
         }
 
-        /* Botones Interactivos Glassmorphism */
+        /* Botones Interactivos Glassmorphism Translúcidos */
         .btn {
             display: block;
-            background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(10px);
+            background: rgba(0, 0, 0, 0.40);
             color: #00f0ff;
-            border: 1px solid rgba(0, 240, 255, 0.5);
+            border: 1px solid rgba(0, 240, 255, 0.6);
             padding: 14px 18px;
             margin: 14px 0;
             text-decoration: none;
@@ -233,46 +233,45 @@
             font-size: 0.88em;
             letter-spacing: 1px;
             transition: all 0.25s ease;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
         }
 
         .btn:hover {
-            background: rgba(0, 240, 255, 0.25);
+            background: rgba(0, 240, 255, 0.35);
             color: #ffffff;
             border-color: #00f0ff;
-            box-shadow: 0 0 20px rgba(0, 240, 255, 0.6);
+            box-shadow: 0 0 20px rgba(0, 240, 255, 0.8);
             transform: translateY(-2px);
         }
 
         .btn-primary {
-            background: rgba(255, 0, 127, 0.15);
-            color: #ff55aa;
-            border-color: rgba(255, 0, 127, 0.6);
+            background: rgba(255, 0, 127, 0.35);
+            color: #ffffff;
+            border-color: rgba(255, 0, 127, 0.8);
         }
 
         .btn-primary:hover {
-            background: rgba(255, 0, 127, 0.35);
+            background: rgba(255, 0, 127, 0.55);
             color: #ffffff;
             border-color: #ff007f;
-            box-shadow: 0 0 20px rgba(255, 0, 127, 0.7);
+            box-shadow: 0 0 20px rgba(255, 0, 127, 0.9);
         }
 
-        /* Módulo de Reproductor de Música Flotante Glass */
+        /* Módulo de Reproductor de Música */
         .music-card {
             margin-top: 25px;
             padding: 16px;
-            background: rgba(255, 255, 255, 0.08);
-            backdrop-filter: blur(15px);
-            border: 1px solid rgba(0, 240, 255, 0.4);
+            background: rgba(0, 0, 0, 0.45);
+            border: 1px solid rgba(0, 240, 255, 0.5);
             border-radius: 18px;
             cursor: pointer;
             transition: all 0.3s ease;
-            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.4);
         }
 
         .music-card:hover {
-            background: rgba(0, 240, 255, 0.15);
-            box-shadow: 0 0 25px rgba(0, 240, 255, 0.4);
+            background: rgba(0, 240, 255, 0.25);
+            box-shadow: 0 0 25px rgba(0, 240, 255, 0.5);
         }
 
         .player-row {
@@ -298,7 +297,7 @@
             cursor: pointer;
         }
 
-        /* Ecualizador de Barras Liquid */
+        /* Ecualizador */
         .equalizer {
             display: flex;
             align-items: flex-end;
@@ -350,11 +349,12 @@
             color: #00f0ff;
             margin-bottom: 4px;
             font-weight: 600;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.8);
         }
 
         .bar-container {
-            background: rgba(0, 0, 0, 0.4);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.2);
             height: 14px;
             border-radius: 6px;
             overflow: hidden;
@@ -364,20 +364,19 @@
             height: 100%;
         }
 
-        /* Banner emergente para auto-play si el navegador bloquea el audio inicial */
+        /* Banner emergente para auto-play */
         .autoplay-overlay {
             position: fixed;
             bottom: 20px;
             left: 50%;
             transform: translateX(-50%);
-            background: rgba(255, 0, 127, 0.9);
-            backdrop-filter: blur(10px);
+            background: rgba(255, 0, 127, 0.95);
             color: white;
             padding: 10px 20px;
             border-radius: 30px;
             font-size: 0.85em;
             font-weight: bold;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.6);
             z-index: 99;
             cursor: pointer;
             animation: pulse-btn 1.5s infinite;
@@ -395,7 +394,7 @@
 </head>
 <body>
 
-    <!-- Imagen de Fondo Blur Suave (DJFOTO) -->
+    <!-- Imagen de Fondo Blur Ultra Suave (DJFOTO) -->
     <div class="bg-image"></div>
     <div class="ambient-light"></div>
 
@@ -404,7 +403,7 @@
         🎵 Toca en cualquier lugar para reproducir 'La Muralla Verde'
     </div>
 
-    <!-- Tarjeta Principal de Cristal Líquido (Liquid Glass) -->
+    <!-- Tarjeta Principal de Cristal Líquido Transparente -->
     <div class="glass-card">
 
         <div class="header-title">¡El Lado B de la vida!</div>
@@ -435,7 +434,7 @@
             <tr>
                 <td class="icon-td">📍</td>
                 <td class="label-td">Dónde:</td>
-                <td class="value-td">Salón Comunal del Barrio<br><span style="color: #bbb; font-size: 0.85em;">Diagonal 58, Tiribí, San José</span></td>
+                <td class="value-td">Salón Comunal del Barrio<br><span style="color: #ddd; font-size: 0.85em;">Diagonal 58, Tiribí, San José</span></td>
             </tr>
             <tr>
                 <td class="icon-td">🕺</td>
@@ -445,7 +444,7 @@
         </table>
 
         <!-- Mandos -->
-        <div style="margin: 22px 0 10px 0; color: #ffff00; font-weight: bold; font-size: 0.9em; text-transform: uppercase; letter-spacing: 1px;">
+        <div style="margin: 22px 0 10px 0; color: #ffff00; font-weight: bold; font-size: 0.9em; text-transform: uppercase; letter-spacing: 1px; text-shadow: 0 1px 3px rgba(0,0,0,0.8);">
             ⚡ Control de Mandos Interactivos ⚡
         </div>
 
@@ -486,7 +485,7 @@
             </div>
         </div>
 
-        <div style="font-size: 0.75em; color: #aaa; margin-top: 22px;">
+        <div style="font-size: 0.75em; color: #ccc; margin-top: 22px; text-shadow: 0 1px 2px rgba(0,0,0,0.8);">
             Insert Coin to Play • 1976 - 2026
         </div>
 
