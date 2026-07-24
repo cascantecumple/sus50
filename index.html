@@ -26,57 +26,43 @@
             background-color: #0b0214;
         }
 
-        /* Fondo DJFOTO con Blur Ultra Leve para Máxima Visibilidad */
+        /* Fondo DJFOTO 100% Nítido y Completo (Sin Blur) */
         .bg-image {
             position: fixed;
-            top: -10px;
-            left: -10px;
-            right: -10px;
-            bottom: -10px;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
             background: url('DJFOTO.png') no-repeat center center fixed;
             background-size: cover;
-            filter: blur(1px) brightness(0.65) contrast(1.05);
-            -webkit-filter: blur(1px) brightness(0.65) contrast(1.05);
-            transform: scale(1.02);
+            filter: brightness(0.55) contrast(1.1);
+            -webkit-filter: brightness(0.55) contrast(1.1);
             z-index: -2;
         }
 
-        /* Capa de destello ambiental neón detrás del cristal */
+        /* Capa de destello ambiental neón sutil */
         .ambient-light {
             position: fixed;
-            width: 320px;
-            height: 320px;
-            background: radial-gradient(circle, rgba(255, 0, 127, 0.25) 0%, rgba(0, 240, 255, 0.2) 50%, rgba(0,0,0,0) 70%);
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(255, 0, 127, 0.2) 0%, rgba(0, 240, 255, 0.15) 50%, rgba(0,0,0,0) 70%);
             border-radius: 50%;
             top: 50%;
             left: 50%;
             transform: translate(-50%, -50%);
             z-index: -1;
             pointer-events: none;
-            animation: pulse-light 6s ease-in-out infinite alternate;
         }
 
-        @keyframes pulse-light {
-            0% { transform: translate(-50%, -50%) scale(0.9); opacity: 0.4; }
-            100% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.7; }
-        }
-
-        /* Tarjeta Principal Estilo Liquid Glass Transparente */
+        /* Tarjeta Principal Limpia (Sin Liquid Glass / Sin Blur) */
         .glass-card {
             width: 100%;
             max-width: 480px;
-            background: rgba(12, 6, 20, 0.42);
-            backdrop-filter: blur(5px) saturate(140%);
-            -webkit-backdrop-filter: blur(5px) saturate(140%);
+            background: rgba(10, 5, 18, 0.65);
             border: 1px solid rgba(255, 255, 255, 0.25);
-            border-top: 1px solid rgba(255, 255, 255, 0.45);
-            border-left: 1px solid rgba(255, 255, 255, 0.30);
-            border-radius: 28px;
+            border-radius: 24px;
             padding: 30px 22px;
-            box-shadow: 
-                0 30px 60px rgba(0, 0, 0, 0.6),
-                inset 0 1px 0 rgba(255, 255, 255, 0.35),
-                0 0 25px rgba(0, 240, 255, 0.2);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 240, 255, 0.15);
             text-align: center;
             position: relative;
             z-index: 1;
@@ -90,7 +76,7 @@
             background: linear-gradient(135deg, #ffffff 0%, #ff77bc 50%, #00f0ff 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            text-shadow: 0 0 20px rgba(255, 0, 127, 0.6);
+            text-shadow: 0 0 20px rgba(255, 0, 127, 0.8);
             margin-bottom: 4px;
         }
 
@@ -103,17 +89,17 @@
             text-shadow: 0 0 10px rgba(0, 240, 255, 0.8);
         }
 
-        /* Casete Retro Transparente */
+        /* Casete Retro */
         .cassette-box {
             margin: 20px auto;
             width: 290px;
             height: 185px;
-            background: rgba(0, 0, 0, 0.35);
-            border: 2px solid rgba(255, 0, 127, 0.8);
+            background: rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(255, 0, 127, 0.85);
             border-radius: 16px;
             padding: 14px;
             position: relative;
-            box-shadow: 0 8px 32px rgba(255, 0, 127, 0.3), inset 0 0 15px rgba(255, 0, 127, 0.2);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
         }
 
         .cassette-label {
@@ -126,7 +112,7 @@
             text-transform: uppercase;
             letter-spacing: 1.2px;
             border: 1.5px solid #ffff00;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
         }
 
         .cassette-wheels {
@@ -139,7 +125,7 @@
         .wheel {
             width: 44px;
             height: 44px;
-            background: rgba(10, 5, 18, 0.85);
+            background: rgba(10, 5, 18, 0.9);
             border-radius: 50%;
             border: 4px dashed #00f0ff;
             box-shadow: 0 0 12px #00f0ff;
@@ -160,16 +146,16 @@
             transform: translateX(-50%);
             width: 150px;
             height: 22px;
-            background: rgba(15, 8, 22, 0.9);
-            border-top: 2px solid rgba(255, 0, 127, 0.8);
-            border-left: 2px solid rgba(255, 0, 127, 0.8);
-            border-right: 2px solid rgba(255, 0, 127, 0.8);
+            background: rgba(15, 8, 22, 0.95);
+            border-top: 2px solid rgba(255, 0, 127, 0.85);
+            border-left: 2px solid rgba(255, 0, 127, 0.85);
+            border-right: 2px solid rgba(255, 0, 127, 0.85);
             border-radius: 6px 6px 0 0;
         }
 
-        /* Cita de Frase Transparente */
+        /* Cita de Frase */
         .quote-card {
-            background: rgba(0, 0, 0, 0.45);
+            background: rgba(0, 0, 0, 0.55);
             border-left: 4px solid #ffff00;
             border-radius: 0 14px 14px 0;
             padding: 14px 16px;
@@ -179,7 +165,7 @@
             font-size: 0.92em;
             line-height: 1.5;
             color: #ffffff;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
         }
 
         /* Tabla de Detalles */
@@ -187,7 +173,7 @@
             width: 100%;
             margin: 22px 0;
             border-collapse: collapse;
-            background: rgba(0, 0, 0, 0.25);
+            background: rgba(0, 0, 0, 0.45);
             border-radius: 12px;
         }
 
@@ -215,15 +201,15 @@
             text-align: left;
             color: #ffffff;
             line-height: 1.45;
-            text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+            text-shadow: 0 1px 3px rgba(0,0,0,0.9);
         }
 
-        /* Botones Interactivos Glassmorphism Translúcidos */
+        /* Botones Interactivos Translúcidos Simples */
         .btn {
             display: block;
-            background: rgba(0, 0, 0, 0.40);
+            background: rgba(0, 0, 0, 0.60);
             color: #00f0ff;
-            border: 1px solid rgba(0, 240, 255, 0.6);
+            border: 1px solid rgba(0, 240, 255, 0.7);
             padding: 14px 18px;
             margin: 14px 0;
             text-decoration: none;
@@ -233,11 +219,11 @@
             font-size: 0.88em;
             letter-spacing: 1px;
             transition: all 0.25s ease;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
         }
 
         .btn:hover {
-            background: rgba(0, 240, 255, 0.35);
+            background: rgba(0, 240, 255, 0.3);
             color: #ffffff;
             border-color: #00f0ff;
             box-shadow: 0 0 20px rgba(0, 240, 255, 0.8);
@@ -245,33 +231,33 @@
         }
 
         .btn-primary {
-            background: rgba(255, 0, 127, 0.35);
+            background: rgba(255, 0, 127, 0.45);
             color: #ffffff;
-            border-color: rgba(255, 0, 127, 0.8);
+            border-color: rgba(255, 0, 127, 0.85);
         }
 
         .btn-primary:hover {
-            background: rgba(255, 0, 127, 0.55);
+            background: rgba(255, 0, 127, 0.7);
             color: #ffffff;
             border-color: #ff007f;
             box-shadow: 0 0 20px rgba(255, 0, 127, 0.9);
         }
 
-        /* Módulo de Reproductor de Música */
+        /* Reproductor de Música */
         .music-card {
             margin-top: 25px;
             padding: 16px;
-            background: rgba(0, 0, 0, 0.45);
-            border: 1px solid rgba(0, 240, 255, 0.5);
+            background: rgba(0, 0, 0, 0.60);
+            border: 1px solid rgba(0, 240, 255, 0.6);
             border-radius: 18px;
             cursor: pointer;
             transition: all 0.3s ease;
-            box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.5);
         }
 
         .music-card:hover {
-            background: rgba(0, 240, 255, 0.25);
-            box-shadow: 0 0 25px rgba(0, 240, 255, 0.5);
+            background: rgba(0, 240, 255, 0.2);
+            box-shadow: 0 0 25px rgba(0, 240, 255, 0.6);
         }
 
         .player-row {
@@ -349,12 +335,12 @@
             color: #00f0ff;
             margin-bottom: 4px;
             font-weight: 600;
-            text-shadow: 0 1px 2px rgba(0,0,0,0.8);
+            text-shadow: 0 1px 2px rgba(0,0,0,0.9);
         }
 
         .bar-container {
-            background: rgba(0, 0, 0, 0.5);
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(0, 0, 0, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.25);
             height: 14px;
             border-radius: 6px;
             overflow: hidden;
@@ -376,7 +362,7 @@
             border-radius: 30px;
             font-size: 0.85em;
             font-weight: bold;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.7);
             z-index: 99;
             cursor: pointer;
             animation: pulse-btn 1.5s infinite;
@@ -394,7 +380,7 @@
 </head>
 <body>
 
-    <!-- Imagen de Fondo Blur Ultra Suave (DJFOTO) -->
+    <!-- Imagen de Fondo (DJFOTO) Nítida -->
     <div class="bg-image"></div>
     <div class="ambient-light"></div>
 
@@ -403,7 +389,7 @@
         🎵 Toca en cualquier lugar para reproducir 'La Muralla Verde'
     </div>
 
-    <!-- Tarjeta Principal de Cristal Líquido Transparente -->
+    <!-- Tarjeta Principal Nítida y Transparente -->
     <div class="glass-card">
 
         <div class="header-title">¡El Lado B de la vida!</div>
@@ -444,7 +430,7 @@
         </table>
 
         <!-- Mandos -->
-        <div style="margin: 22px 0 10px 0; color: #ffff00; font-weight: bold; font-size: 0.9em; text-transform: uppercase; letter-spacing: 1px; text-shadow: 0 1px 3px rgba(0,0,0,0.8);">
+        <div style="margin: 22px 0 10px 0; color: #ffff00; font-weight: bold; font-size: 0.9em; text-transform: uppercase; letter-spacing: 1px; text-shadow: 0 1px 3px rgba(0,0,0,0.9);">
             ⚡ Control de Mandos Interactivos ⚡
         </div>
 
@@ -485,7 +471,7 @@
             </div>
         </div>
 
-        <div style="font-size: 0.75em; color: #ccc; margin-top: 22px; text-shadow: 0 1px 2px rgba(0,0,0,0.8);">
+        <div style="font-size: 0.75em; color: #ccc; margin-top: 22px; text-shadow: 0 1px 2px rgba(0,0,0,0.9);">
             Insert Coin to Play • 1976 - 2026
         </div>
 
